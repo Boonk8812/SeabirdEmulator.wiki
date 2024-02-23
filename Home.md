@@ -1,0 +1,2 @@
+Welcome to the SeabirdEmulator wiki!
+Seabird is a emulator written in Dart, Gradle, Java, C, C++, and more languages! This emulator can emulate game consoles, computers, and other computing devices / microcontrollers and more!
